@@ -1,0 +1,253 @@
+.header{
+    background: linear-gradient(lightgreen,lightcyan);
+    justify-content: center;
+    display: flex;
+    width: 100%;
+    height: 400px;
+    padding: 3px;
+     box-shadow: 5px 1vh lightgreen,white;
+}
+
+
+
+.img{
+    width: 100px;
+    height: 100px;
+    position: absolute;
+    margin-left: 30px;
+    left: 10px;
+    top: 90px;
+}
+.image-wrapper img{
+    padding: 1px;
+    width: 10%;
+    height: 10%;
+    border-radius: 50%;
+    object-fit: cover;
+    width: 110px;
+    height: 110px;
+    position: absolute;
+    margin-left: 20px;
+    left: 510px;
+    top: 80px;
+}
+.img{
+    width: 100%;
+    height: 100%;
+    border-radius: 50%;
+    background: lightgreen;
+    padding: 10px;
+    animation: pulse 2s infinite;
+}
+@keyframes rotate{
+    to{tra}
+}
+@keyframes rotateGlow{
+    0%{filter: drop-shadow(0 0 10px #00ffcc);}
+    50%{filter: drop-shadow(0 0 20px #7f00ff);}
+    100%{filter: drop-shadow( 0 0 10px #ff0080);}
+
+}
+.header{
+    justify-content: center;
+    display: flex;
+    color: purple;
+    font-style: oblique;
+}
+h1{
+    margin-top: 10px;
+    font-size: 30px;
+}
+.sparkle{
+    font-size: 40px;
+    color:yellow;
+    position: relative;
+    display: inline-block;
+    animation: glow 2s ease-in-out infinite;
+}
+@keyframes glow{
+    0%{
+        text-shadow:0 0 5px azure,0 0 10px azure;
+    }
+    50%{
+        text-shadow: 0 0 15px azure,0 0 30px silver;
+    }
+    100%{
+        text-shadow: 0 0 5px silver,0 0 10px silver;
+    }
+}
+marquee{
+    background: linear-gradient(navy)
+}
+.headers img{
+    width: 150px;
+    height: 150px;
+    position: absolute;
+    margin-left: 30px;
+    bottom: 40px;
+    padding: 300px;
+    left: -50px;
+    border-radius: 50%;
+    object-fit: cover;
+    position: absolute;
+    border: black; 
+    top: 10px;
+
+}
+.headers button{
+
+    background-color: lightgreen;
+    color: black;
+    padding: 10px 20px;
+    bottom: 270px;
+    position: absolute;
+    left: 28%;
+    font-weight: bold;
+    z-index: 10;
+    
+
+}
+.headers button:hover{
+    background-color: beige;
+    color: azure;
+    box-shadow:  0 0 10px pink;
+}
+.input-box{
+    transform: translateY(-10px);
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 10px;
+    opacity: 0.5;
+    transition: opacity 0.3s ease;
+    transition: border-box;
+}
+button{
+background: bisque;
+    color: #fff;
+    border-radius: 15px;
+    padding: 20px;
+        transition: transform 0.3s,box-shadow 0.3s;
+}
+a{
+    text-decoration: none;
+}
+.second img{
+    width: 150px;
+    height: 150px;
+    position: absolute;
+    margin-left: 60px;
+    bottom: 60px;
+    padding: 300px;
+    left:280px;
+    border-radius: 50%;
+    object-fit: cover;
+    position: absolute;
+    border: black; 
+    top: 10px;
+
+}
+
+.second button{
+background-color:lightgreen;
+    color: black;
+    padding: 10px 20px;
+    bottom: 270px;
+    
+    position: absolute;
+    left: 52%;
+    font-weight: bold;
+    z-index: 10;
+    
+    
+
+}
+.second button:hover{
+    background-color: beige;
+    color: azure;
+    box-shadow:  0 0 10px pink;
+    text-emphasis: 0.3s;
+}
+.input-box{
+    transform: translateY(-10px);
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 10px;
+    opacity: 0.5;
+    transition: opacity 0.3s ease;
+    transition: border-box;
+}
+button{
+background: bisque;
+    color: #fff;
+    border-radius: 15px;
+    padding: 20px;
+        transition: transform 0.3s,box-shadow 0.3s;
+}
+a{
+    text-decoration: none;
+}
+.third img{
+    width: 150px;
+    height: 150px;
+    position: absolute;
+    margin-left: 60px;
+    bottom: 60px;
+    padding: 300px;
+    left:600px;
+    border-radius: 50%;
+    object-fit: cover;
+    position: absolute;
+    border: black; 
+    top: 10px;
+
+}
+.third button{
+background-color:lightgreen;
+    color: black;
+    padding: 10px 20px;
+    bottom: 270px;
+    position: absolute;
+    left: 73%;
+    font-weight: bold;
+    z-index: 10;
+    
+    
+
+}
+.third button:hover{
+    background-color: beige;
+    color: azure;
+    box-shadow:  0 0 10px pink;
+    text-emphasis: 0.3s;
+}
+.input-box{
+    transform: translateY(-10px);
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 10px;
+    opacity: 0.5;
+    transition: opacity 0.3s ease;
+    transition: border-box;
+}
+button{
+background: bisque;
+    color: #fff;
+    border-radius: 15px;
+    padding: 20px;
+        transition: transform 0.3s,box-shadow 0.3s;
+}
+a{
+    text-decoration: none;
+}
+.sparkle-btn{
+    background: radial-gradient(lightcyan,yellow);
+}
+.spark{
+     background: radial-gradient(circle,lightcyan,yellow);
+}
+.sparkles{
+    background: radial-gradient(circle,lightcyan,yellow);
+}
+.sparkle{
+    background: radial-gradient(circle,gold,red);
+}
